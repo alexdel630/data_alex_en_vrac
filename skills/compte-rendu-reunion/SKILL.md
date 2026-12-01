@@ -37,3 +37,18 @@ description: Transformer des notes brutes ou une transcription de réunion en co
 ```
 
 Termine en listant ce qui était ambigu dans les notes et mérite une vérification.
+
+## Pour une base de connaissances NKM
+
+Si le compte rendu doit entrer dans une base de connaissances NKM (présence de `INDEX.md` et
+`gabarits/entree-compte-rendu.md` dans le dépôt, ou demande de l'utilisateur), produis-le **au
+format du gabarit d'entrée** plutôt qu'au format ci-dessus :
+
+- en-tête YAML `type: source`, `sous_type: compte-rendu`, date, participants, projet, tags du
+  vocabulaire, `confidentialite` ;
+- rubriques **Décisions** (avec « Raison : »), **Retours d'expérience**, **Définitions**,
+  **Procédures**, **Actions** (responsable — action — échéance) et **Discussion (non extraite)** ;
+- une puce = une idée.
+
+Propose ensuite d'enchaîner avec le skill `nkm-ingerer` pour découper le compte rendu en notes
+unitaires et ouvrir la merge request de validation.

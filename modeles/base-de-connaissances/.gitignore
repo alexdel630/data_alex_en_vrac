@@ -1,0 +1,15 @@
+# Les fichiers d'origine (PDF, Office) ne sont pas stockés dans la base : seul leur chemin l'est.
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+.obsidian/workspace*.json
+__pycache__/

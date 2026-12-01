@@ -1,0 +1,29 @@
+# CI de la base de connaissances (GitLab) : le linter bloque toute merge request non conforme.
+stages: [qualite, revue]
+
+lint:
+  stage: qualite
+  image: python:3.12-slim
+  before_script:
+    - pip install --quiet pyyaml
+  script:
+    - python outils/lint_base.py .
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+# Rapport de revue mensuel : créer un « Pipeline schedule » (CI/CD > Schedules) sur la branche
+# principale avec la variable REVUE_MENSUELLE=1. Les alertes (revues dépassées, notes orphelines,
+# notes trop longues) sont publiées en artefact.
+revue-mensuelle:
+  stage: revue
+  image: python:3.12-slim
+  before_script:
+    - pip install --quiet pyyaml
+  script:
+    - python outils/lint_base.py . | tee rapport-revue.txt || true
+  artifacts:
+    paths: [rapport-revue.txt]
+    expire_in: 90 days
+  rules:
+    - if: $REVUE_MENSUELLE == "1"

@@ -1,0 +1,27 @@
+# Vocabulaire contrôlé : seuls ces tags sont acceptés par le linter.
+# Ajouter un tag = modifier ce fichier par merge request (éviter les doublons de sens).
+tags:
+  # Domaines
+  - simulation
+  - unreal
+  - infrarouge
+  - radiometrie
+  - capteur
+  - rendu
+  - atmosphere
+  - ia
+  - logiciel
+  - donnees
+  # Organisation
+  - projet
+  - planning
+  - risque
+  - qualite
+  - outillage
+  - gestion-de-configuration
+  - securite
+  # Nature
+  - architecture
+  - methode
+  - validation
+  - performance

@@ -39,6 +39,7 @@ Modèles prêts à remplir (Excel, Word, PowerPoint), régénérables avec le `b
 | [`gestion-projet/`](modeles/gestion-projet) | Registre des risques, matrice RACI, tableau de bord projets, suivi des actions, compte rendu de réunion |
 | [`ingenierie/`](modeles/ingenierie) | Cahier des charges, traçabilité des exigences, AMDEC, revue de conception |
 | [`administratif/`](modeles/administratif) | Devis, facture, suivi des temps, notes de frais |
+| [`base-de-connaissances/`](modeles/base-de-connaissances) | Gabarit de base de connaissances NKM : arborescence, gabarits, linter, CI GitLab |
 
 ### `tutos/`
 
@@ -50,7 +51,7 @@ Tutoriels en français : logiciel (Git, Python, VS Code, architecture…), algor
 
 Skills prêts à installer dans un assistant IA : `grill-me`, compte rendu de réunion, revue de
 code, message de commit, tests, spécifications, analyse de risques, gestion de configuration
-GitLab + Git + DVC. Voir [`skills/README.md`](skills/README.md).
+GitLab + Git + DVC, et la suite `nkm-*` pour une base de connaissances entretenue par l'IA. Voir [`skills/README.md`](skills/README.md).
 
 ### `calculs/`
 

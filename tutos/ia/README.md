@@ -19,12 +19,13 @@ Les contenus sont neutres vis-à-vis des fournisseurs. Les produits évoluent tr
 | 09 | [MCP : connecter l'IA à vos outils](09-mcp-model-context-protocol.md) | Brancher et écrire des serveurs MCP, en sécurité |
 | 10 | [Harnais et outils IA open source](10-harnais-et-outils-open-source.md) | Agents, frameworks et modèles locaux libres, licences |
 | 11 | [Les skills](11-skills.md) | Installer et écrire des skills (grill me, CR, revue de code, gestion de configuration…) |
+| 12 | [Neural Knowledge Management](12-neural-knowledge-management.md) | Base de connaissances d'équipe entretenue par l'IA : préparation des données, ingestion, validation, interrogation |
 
 ## Parcours conseillés
 
 - **Découverte (1 h)** : 01 → 02 → 06 → 07
 - **Chef de projet** : 01 → 02 → 03 → 05 → 06 → 07
-- **Développeur** : 01 → 02 → 04 → 06 → 07 → 08 → 09 → 10 → 11
+- **Développeur** : 01 → 02 → 04 → 06 → 07 → 08 → 09 → 10 → 11 → 12
 
 ## Les 5 règles d'or
 

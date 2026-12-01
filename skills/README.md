@@ -14,6 +14,13 @@ Compétences prêtes à installer dans un assistant compatible avec le format **
 | [`redaction-specs`](redaction-specs/SKILL.md) | Cahier des charges et exigences testables. |
 | [`analyse-de-risques`](analyse-de-risques/SKILL.md) | Registre des risques coté P × I avec plan d'action. |
 | [`gestion-de-configuration-gitlab-dvc`](gestion-de-configuration-gitlab-dvc/SKILL.md) | Gestion de configuration avec GitLab, Git et DVC : baselines, MR, CI, audit. |
+| [`nkm-initialiser-base`](nkm-initialiser-base/SKILL.md) | Créer une base de connaissances NKM dans un dépôt privé à partir du gabarit. |
+| [`nkm-ingerer`](nkm-ingerer/SKILL.md) | Enregistrer une source, la découper en notes unitaires, ouvrir la merge request de validation. |
+| [`nkm-interroger`](nkm-interroger/SKILL.md) | Répondre à partir de la base en citant les notes. |
+| [`nkm-verifier-note`](nkm-verifier-note/SKILL.md) | Contrôler une note avant validation. |
+| [`nkm-revue`](nkm-revue/SKILL.md) | Rapport de revue mensuel de la base. |
+
+Les skills `nkm-*` s'utilisent avec le gabarit [`modeles/base-de-connaissances`](../modeles/base-de-connaissances/README.md) et le [tuto 12](../tutos/ia/12-neural-knowledge-management.md).
 
 ## Installation
 
