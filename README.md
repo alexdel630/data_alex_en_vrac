@@ -57,3 +57,5 @@ GitLab + Git + DVC, et la suite `nkm-*` pour une base de connaissances entretenu
 
 Calculs scientifiques reproductibles. [`luminance_mwir/`](calculs/luminance_mwir) : luminance
 du fond de ciel en infrarouge moyen (3-5 µm) de 0,5 à 15 km d'altitude, avec libRadtran.
+[`echauffement_cinetique/`](calculs/echauffement_cinetique) : modèle Python `aerotherm` de
+température de surface d'un corps en vol (échauffement cinétique transitoire), avec notes de cours.

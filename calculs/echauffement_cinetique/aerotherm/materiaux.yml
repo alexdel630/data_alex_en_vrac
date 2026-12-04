@@ -1,0 +1,8 @@
+# Mini-base de matériaux : propriétés constantes, valeurs typiques autour de l'ambiante.
+# Ordres de grandeur de dimensionnement : remplacer par les fiches du fournisseur si disponibles.
+# rho : kg/m³ ; cp : J/(kg·K) ; k : W/(m·K)
+aluminium:   {rho: 2700, cp: 900,  k: 150,  note: "alliage type 2024/7075"}
+titane:      {rho: 4430, cp: 560,  k: 7,    note: "alliage Ti-6Al-4V"}
+acier_inox:  {rho: 8000, cp: 500,  k: 16,   note: "inox austénitique type 304"}
+composite:   {rho: 1600, cp: 1000, k: 0.8,  note: "carbone/époxy, conduction dans l'épaisseur"}
+peinture:    {rho: 1400, cp: 1200, k: 0.3,  note: "peinture polyuréthane, couche épaisse"}

@@ -1,0 +1,31 @@
+# Corps d'exemple : un nez et deux zones de fuselage. Couches de l'extérieur vers l'intérieur.
+options:
+  re_transition: 500000        # Reynolds de transition laminaire -> turbulent
+  tout_turbulent: false        # true = hypothèse prudente pour la température maximale
+  methode_point_arret: auto    # auto (Fay-Riddell < Mach 5, Sutton-Graves au-delà) | fay_riddell | sutton_graves
+  environnement_radiatif: air_local   # ou une température en K (par exemple 220 pour un « ciel froid »)
+  delta_T_atmosphere: 0        # décalage de température de l'atmosphère standard (K)
+
+zones:
+  - nom: nez
+    type: point_arret
+    rayon: 0.05                # m
+    emissivite: 0.4            # titane oxydé
+    couches:
+      - {materiau: titane, epaisseur: 0.003, noeuds: 6}
+
+  - nom: fuselage_avant
+    type: plaque_plane
+    x: 0.5                     # m depuis le bord d'attaque
+    emissivite: 0.9            # peint
+    mince: true                # aluminium fin : paroi isotherme (Biot vérifié)
+    couches:
+      - {materiau: aluminium, epaisseur: 0.002}
+
+  - nom: fuselage_composite
+    type: plaque_plane
+    x: 3.0
+    emissivite: 0.9
+    couches:
+      - {materiau: peinture, epaisseur: 0.0003, noeuds: 3}
+      - {materiau: composite, epaisseur: 0.006, noeuds: 12}

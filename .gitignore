@@ -12,3 +12,7 @@ credentials.json
 # Systeme
 .DS_Store
 Thumbs.db
+
+# Python
+__pycache__/
+.pytest_cache/
